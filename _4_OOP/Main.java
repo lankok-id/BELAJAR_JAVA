@@ -1,4 +1,5 @@
 // import myPackage.Handphone; kalau Handphone berada di package yang berbeda
+// kalau di level yang sama ga perlu import
 
 public class Main {
     public static void main(String[] args) {
